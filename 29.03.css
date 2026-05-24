@@ -1,0 +1,91 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background-color: rgb(213, 191, 226);
+	margin: 0;
+}
+#pet {
+	font-size: 160px;
+	cursor: pointer;
+}
+.game-container {
+	background-color: rgb(255, 221, 237);
+	width: 60%;
+	height: 80%;
+	padding: 30px;
+	margin: 30px auto;
+	border-radius: 30px;
+	box-shadow: 0 10px 25px rgb(109, 109, 109);
+	text-align: center;
+}
+.stat-box {
+	width: 40%;
+}
+.progress-box {
+	background-color: rgb(99, 99, 99);
+	height: 15px;
+	border-radius: 5px;
+}
+.box {
+	height: 100%;
+	width: 50%;
+}
+#hunger-percent {
+	background-color: rgb(143, 164, 255);
+}
+#joi-percent {
+	background-color: rgb(143, 164, 255);
+}
+#sdorovia-percent {
+	background-color: rgb(143, 164, 255);
+}
+.stat-container {
+	display: flex;
+	justify-content: space-around;
+}
+.buttons {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-top: 40px;
+	gap: 100px;
+}
+.buttons button {
+	background-color: rgb(242, 255, 127);
+	width: 180px;
+	height: 50px;
+}
+.btn {
+	font-size: 30px;
+	cursor: pointer;
+}
+#okno::backdrop {
+	background-color: rgb(211, 209, 205);
+}
+#okno {
+	border-radius: 20px;
+	box-shadow: 4px 4px 4px rgb(226, 219, 187);
+}
+.btn:hover {
+	transform: scale(1.1);
+	transition: transform 0.3s ease;
+}
+.btnquo:hover {
+	transform: scale(1.1);
+	transition: transform 0.3s ease;
+}
+#mon {
+	font-size: 20px;
+}
+#help {
+	font-size: 30px;
+}
+.ll {
+	font-size: 20px;
+}
+.bit {
+	padding-right: 60%;
+}

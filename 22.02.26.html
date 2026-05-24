@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="22.02.26.css" />
+	</head>
+	<body>
+		<h1 class="texta">Игра КАМЕНЬ ,НОЖНИЦЫ ,БУМАГА</h1>
+		<button popovertarget="okno" popovertargetaction="show">❓</button>
+		<div class="buttons">
+			<button onclick="play('✊')">✊</button>
+			<button onclick="play('✌')">✌</button>
+			<button onclick="play('✋')">🤚</button>
+		</div>
+		<div id="result"></div>
+		<h3>Статистика боёв</h3>
+		<table border="2" cellpading="10">
+			<tr>
+				<td>Компьютер</td>
+				<td>Пользователь</td>
+			</tr>
+			<tr>
+				<td id="tdComp">0</td>
+				<td id="tdUser">0</td>
+			</tr>
+		</table>
+		<div popover="auto" id="okno">
+			<h1>Правила игры</h1>
+			<p>Выбери камень ножницы или бумагу</p>
+			<p>компьютер сделыет свой выбор</p>
+			<ul>
+				<li>Камень ломает ножницы (камень побеждает).</li>
+				<li>Ножницы режут бумагу (ножницы побеждают).</li>
+				<li>Бумага накрывает камень (бумага побеждает).</li>
+			</ul>
+			<button popovertarget="okno" popovertargetaction="hide">❌</button>
+		</div>
+		<script src="22.02.26.js"></script>
+	</body>
+</html>

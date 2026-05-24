@@ -1,0 +1,41 @@
+#result {
+	text-align: center;
+	color: brown;
+	font-size: 50px;
+}
+#ball {
+	width: 200px;
+	height: 200px;
+	font-size: 90px;
+	background-color: radial-gradient(
+		circle at 30% 30%,
+		rgb(0, 0, 0),
+		rgb(31, 8, 8)
+	);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+	cursor: pointer;
+}
+@keyframes shake {
+	0% {
+		transform: translate(2px, 2px) rotate(0deg);
+	}
+	25% {
+		transform: translate(-2px, -2px) rotate(-1deg);
+	}
+	50% {
+		transform: translate(2px, -2px) rotate(1deg);
+	}
+	75% {
+		transform: translate(-2px, 2px) rotate(0deg);
+	}
+	100% {
+		transform: translate(2px, 2px) rotate(-1deg);
+	}
+}
+#ball.shake {
+	animation: shake 0.3s infinite;
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="29.03.css" />
+	</head>
+	<body>
+		<div class="game-container">
+			<h1>Мой питомец</h1>
+			<p id="mon">💸 <span id="score">0</span></p>
+			<div id="pet">🐱</div>
+			<div class="stat-container">
+				<div class="stat-box">
+					<div>Сытость: <span id="hunger">50</span>%</div>
+					<div class="progress-box">
+						<div id="hunger-percent" class="box"></div>
+					</div>
+					<div>Здоровье: <span id="sdorovia">50</span>%</div>
+					<div class="progress-box">
+						<div id="sdorovia-percent" class="box"></div>
+					</div>
+					<div class="eat">
+						<div>Радость: <span id="joi">50</span>%</div>
+						<div class="progress-box">
+							<div id="joi-percent" class="box"></div>
+						</div>
+						<div class="buttons">
+							<button class="btn" onclick="pocormit()" id="btn-pocormit">
+								🍕
+							</button>
+							<button class="btn" onclick="shower()" id="btn-shower">💉</button>
+							<button class="btn" onclick="sleep()" id="btn-sleep">😴</button>
+							<button class="btn" onclick="fun()" id="btn-fun">🎠</button>
+							<button class="btn" onclick="minigames()" id="btn-minigames">
+								💰
+							</button>
+							<button
+								class="btnquo"
+								popovertarget="okno"
+								popovertargetaction="show"
+							>
+								❓
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<p id="help">Привет, я твой питомец</p>
+			<div popover="auto" id="okno">
+				<h1>Правила игры</h1>
+				<ul class="ll">
+					<li>Ухаживайте за своим питомцем</li>
+					<li>
+						Кормление: следите за показателями сытости (голода). Не
+						перекармливайте его.
+					</li>
+				</ul>
+				<ul>
+					<li>
+						Развлечения: чтобы зверек не грустил и рос здоровым, с ним нужно
+						играть. В процессе игры он теряет единицы сытости, но повышает
+						уровень счастья.
+					</li>
+					<li>Кнопка спать овечает за его сон.</li>
+					<li>❗ Зарабатывайте деньги для питомца, чтобы его покормить.</li>
+					<li>Цены: 🍕15$; 💉10$</li>
+				</ul>
+				<button popovertarget="okno" popovertargetaction="hide">❌</button>
+			</div>
+			<h1>Мини-игры</h1>
+			<a href="22.02.26.html" class="bit">Камень,ножницы,бумага</a>
+			<a href="08.02.26.html" class="btt">Угадай число</a>
+		</div>
+
+		<canvas id="canvas"></canvas>
+		<script src="29.03.js"></script>
+	</body>
+</html>
